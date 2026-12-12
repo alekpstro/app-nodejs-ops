@@ -6,7 +6,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'TWOJ_ADRES_DO_REPO', branch: 'master'
+                git url: 'https://github.com/alekpstro/app-nodejs.git', branch: 'master'
             }
         }
 
